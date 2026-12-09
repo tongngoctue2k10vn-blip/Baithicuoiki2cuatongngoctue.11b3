@@ -1,0 +1,6 @@
+{
+  "name": "EcoHealth Check - Sống Xanh & Sức Khỏe Học Đường",
+  "description": "Ứng dụng tự đánh giá thói quen sống xanh và sức khỏe học đường dành cho học sinh THPT dựa trên 4 nghiên cứu khoa học uy tín.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
